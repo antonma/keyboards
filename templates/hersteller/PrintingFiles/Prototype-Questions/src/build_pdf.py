@@ -40,7 +40,7 @@ def image(name,maxw=150*mm,maxh=80*mm):
     p=D+'/img/'+name; w,h=Image.open(p).size
     ww=min(maxw,w*25.4/120*mm); hh=ww*h/w
     if hh>maxh: hh=maxh; ww=hh*w/h
-    return KeepTogether([RLImage(p,width=ww,height=hh),Paragraph(esc(CAP.get(name,''))+' <font color="#888888">(%s)</font>'%name,st['cap'])])
+    return KeepTogether([RLImage(p,width=ww,height=hh),Paragraph(esc(CAP.get(name,'')),st['cap'])])
 def sw(col,line=False):
     d=Drawing(26,12)
     if line: d.add(Line(0,6,26,6,strokeColor=col,strokeWidth=2))
@@ -52,8 +52,7 @@ def legend():
           [sw(MAG),Paragraph('<b>magenta</b> = base frame (图层 1)',st['body'])],
           [sw(RED,True),Paragraph('<b>red line</b> = reference line (print area edge of the neighbour keys)',st['body'])]]
     t=Table(rows,colWidths=[10*mm,150*mm]); t.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'MIDDLE'),('TOPPADDING',(0,0),(-1,-1),1),('BOTTOMPADDING',(0,0),(-1,-1),1)]))
-    note=Paragraph('外框 and 图层 1 are empty in the PDF export of the file; they are drawn in the images from their coordinates in the .af file. / 导出的 PDF 中 外框 和 图层 1 是空的，图中根据 .af 文件中的坐标绘制。',st['cap'])
-    return KeepTogether([Paragraph('Colour code in the images / 图片颜色说明',st['sub']),t,note])
+    return KeepTogether([Paragraph('Colour code in the images / 图片颜色说明',st['sub']),t])
 lines=open(S+'/tina_questions_text.md',encoding='utf-8').read().split('\n')
 story=[]; buf=[]; legend_done=False; cur0=False; titles=[]
 def flush():

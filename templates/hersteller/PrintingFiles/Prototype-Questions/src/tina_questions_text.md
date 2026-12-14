@@ -45,7 +45,6 @@ The prototype may have been printed from another file.
 1. 样品是否完全按照这个文件（DELTASET_Alpine_STA_correction_test_final.pdf）打印的？
 2. 如果不是，请把实际使用的文件发给我。
 
-Images: none
 
 IMAGES: (none)
 
@@ -60,7 +59,7 @@ The neighbour keys A and S are 225.35–245.35 mm.
 So the CapsLock print area is 0.99 mm lower than the row.
 外框 is only 0.11 mm lower. 图层 1 top is the same as A and S (228.26 mm).
 The icon follows 外框 (2.78 mm below 外框 top), not the print area.
-On the photo (IMG_8272) the gap above the icon is about 9 % of the face height. In the file it is 19 % (about 1.3 mm less space at the top).
+On the photo the gap above the icon is about 9 % of the face height. In the file it is 19 % (about 1.3 mm less space at the top).
 Key "<" (key_less_r2): the print area is 0.39 mm to the right of the 外框 centre.
 CapsLock is the only key on the board with this.
 
@@ -82,7 +81,6 @@ Please clarify with the designer.
 4. 为什么 "<" 键的打印区域比 外框 中心偏右 0.39 mm？
 请和设计师确认。
 
-Images: p1_template_capslock.png (orange = print area, cyan = 外框, magenta = 图层 1, red = A/S print area top/bottom), overlay_IMG_8272a.png
 
 IMAGES: p1_template_capslock.png, overlay_IMG_8272a.png, p3_template_less.png
 
@@ -100,9 +98,9 @@ Row r3: A row −0.23 mm. Ä, Ö, numpad −0.14 mm. nav r3 and # r3 −0.61 mm.
 Row r2: Y row +0.13 mm. nav r2, "<", 1u shift −0.24 mm. Numpad Enter −0.34 mm.
 Row r1: from −0.11 to +0.31 mm (widely spread).
 Examples on the photos:
-- F12: 外框 and legend are 0.37 mm higher than on F11 and Druck (IMG_8275).
-- Numpad Enter: 外框 and icon are 0.56 mm higher than on "3" (IMG_8265, IMG_8266). The numpad "+" has the same construction and is correct.
-- Exit (key_exit_r6): 外框 is 0.32 mm lower relative to its base than on F1–F11. The legend is 1.54 mm below the 图层 1 top (F11: 1.23 mm) (IMG_8283).
+- F12: 外框 and legend are 0.37 mm higher than on F11 and Druck.
+- Numpad Enter: 外框 and icon are 0.56 mm higher than on "3". The numpad "+" has the same construction and is correct.
+- Exit (key_exit_r6): 外框 is 0.32 mm lower relative to its base than on F1–F11. The legend is 1.54 mm below the 图层 1 top (F11: 1.23 mm).
 
 **Possible reason**
 The blocks were probably placed separately by hand in the file.
@@ -120,7 +118,6 @@ Please clarify with the designer.
 3. 每一排正确的数值是多少？
 请和设计师确认。
 
-Images: p2_template_f12.png, p2_template_numpad.png, p2_template_xcandidates_exit.png (Exit, with Entf), photos IMG_8275, IMG_8266, IMG_8283
 
 IMAGES: p2_template_f12.png, p2_template_numpad.png, p2_template_xcandidates_exit.png, IMG_8275.JPEG, IMG_8266.JPEG, IMG_8283.JPEG
 
@@ -153,7 +150,6 @@ Please clarify with the designer.
 2. 每个键帽或每个治具的偏移量是否不同？
 请和设计师确认。
 
-Images: overview.png / overlay_IMG_8271a.png, overlay_IMG_8275l.png, overlay_IMG_8279a.png
 
 IMAGES: overview.png, overlay_IMG_8271a.png, overlay_IMG_8275l.png, overlay_IMG_8279a.png
 
@@ -182,7 +178,6 @@ Please clarify with the designer.
 2. 每种键帽尺寸的可用印刷区域是多少？
 请和设计师确认。
 
-Images: overlay_IMG_8279a.png
 
 IMAGES: overlay_IMG_8279a.png
 
@@ -210,7 +205,6 @@ Please clarify with the designer.
 2. 较小的尺寸是否会在键帽底边留下一条未印刷的区域？
 请和设计师确认。
 
-Images: p2_template_f12.png
 
 IMAGES: p5_template_sizes.png
 
@@ -220,7 +214,7 @@ IMAGES: p5_template_sizes.png
 ## 第 6 点 – 不同 STA 行的顶面大小不同（Pos1 r5 与 Exit r6）
 
 **What I see**
-On the prototype, key_pos1_r5 (below Exit) looks clearly larger than key_exit_r6 (IMG_8283).
+On the prototype, key_pos1_r5 (below Exit) looks clearly larger than key_exit_r6.
 In the template both have the same print area: 20.00 × 20.00 mm.
 外框 is also the same: 14.67 × 14.62 mm.
 外框 sits 0.84 mm above its base on r5 and 1.23 mm on r6.
@@ -239,7 +233,6 @@ Please clarify with the designer.
 2. 每一排的顶面大小是多少？这样我可以调整模板。
 请和设计师确认。
 
-Images: IMG_8283 (Pos1 below Exit)
 
 IMAGES: p6_template_pos1_exit.png, IMG_8283.JPEG
 
@@ -249,9 +242,9 @@ IMAGES: p6_template_pos1_exit.png, IMG_8283.JPEG
 ## 第 7 点 – 缺口 / 小瑕疵
 
 **What I see**
-- IMG_8281 (X, white top, dark translucent skirt): a dark notch at the front-left edge, where the white top meets the dark skirt.
-- IMG_8282 (Y): several small chips at the bottom edge of the dark skirt, at the front, mainly on the right. The white/dark boundary is uneven there.
-- IMG_8280 (dark Shift with arrow): a light spot on the front edge of the top face, left of centre. It may be a chip.
+- X (white top, dark translucent skirt): a dark notch at the front-left edge, where the white top meets the dark skirt.
+- Y: several small chips at the bottom edge of the dark skirt, at the front, mainly on the right. The white/dark boundary is uneven there.
+- Dark Shift with arrow: a light spot on the front edge of the top face, left of centre. It may be a chip.
 
 **Possible reason**
 Two-shot molding, deburring or transport.
@@ -266,7 +259,6 @@ Please clarify with the designer.
 2. 批量生产时如何避免？
 请和设计师确认。
 
-Images: chips.jpg (crops of all three) and the originals IMG_8281, IMG_8282, IMG_8280
 
 IMAGES: chips.jpg, IMG_8281.JPEG, IMG_8282.JPEG, IMG_8280.JPEG
 
@@ -277,7 +269,7 @@ IMAGES: chips.jpg, IMG_8281.JPEG, IMG_8282.JPEG, IMG_8280.JPEG
 
 **What I see**
 In the template all legends are centred (1.25u: 6.03 / 6.03 mm; 1u: 3.58 / 3.58 mm; Fn 1u: 3.48 / 3.68 mm).
-On the photos (IMG_8285, IMG_8284) the legend centre is left of the face centre (negative = left):
+On the photos the legend centre is left of the face centre (negative = left):
 Strg-L −0.42 mm, Win −0.53 mm, Alt −0.81 mm, pink box icon about −0.6 mm, Alt 1u −0.12 mm, Fn 1u −0.51 mm, Strg 1u −0.29 mm.
 The white reference caps are centred (arrow 1u −0.15 mm, Shift −0.05 mm).
 The uncertainty is about ±0.25 mm.
@@ -295,9 +287,30 @@ Please clarify with the designer or the printer.
 2. 这些键帽的印刷位置是否向左偏移了 0.3–0.6 mm？
 请和设计师或印刷师傅确认。
 
-Images: overlay_IMG_8285_h.png, overlay_IMG_8284_h.png
 
 IMAGES: overlay_IMG_8285_h.png, overlay_IMG_8284_h.png
+
+---
+
+## Point 9 – Next step: may I correct the file myself?
+## 第 9 点 – 下一步：我可以自己修改文件吗？
+
+**What I want to do**
+I can correct the template myself.
+I would align the print areas, 外框 and legends to the rows and give the legends more space to the edge.
+Before I do this, I need to know what the mold defines (points 1 to 6).
+
+**Questions**
+1. May I correct the alignment in the file myself?
+2. After my correction, will the designer check the file before printing?
+Please clarify with the designer.
+
+**问题 / Questions (中文)**
+1. 我可以自己在文件中修正对齐吗？
+2. 我修改之后，设计师能在印刷前检查一下文件吗？
+请和设计师确认。
+
+IMAGES: (none)
 
 ---
 
