@@ -23,3 +23,8 @@
 | IMG_8280.JPEG | | | Prototype Shift: spot on the front edge. |
 | overlay_IMG_8285_h.png | | | Prototype Strg, Win, Alt: legends 0.4–0.8 mm left of centre. |
 | overlay_IMG_8284_h.png | | | Prototype Alt, Fn, Strg (1u): legends 0.1–0.5 mm left of centre. |
+| IMG_8272.JPEG | | | Prototype: CapsLock. |
+| IMG_8271.JPEG | | | Prototype: Numpad "+". |
+| IMG_8279.JPEG | | | Prototype: pink "# '". |
+| IMG_8285.JPEG | | | Prototype: bottom row left (Strg, Win, Alt). |
+| IMG_8284.JPEG | | | Prototype: bottom row right (Alt, Fn, Strg). |
