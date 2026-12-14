@@ -15,7 +15,7 @@ Colour code in all template renders: orange = print area (打印), cyan = top-fa
 | IMG_8275.JPEG | 880x530 | Point 2 | Prototype F12 (left) and Exit X-icon (right), photo crop. |
 | IMG_8266.JPEG | 420x820 | Point 2 | Prototype Numpad Enter, rotated 90 deg counter-clockwise from the original so that the icon reads as in the template. |
 | IMG_8283.JPEG | 1536x1500 | Points 2, 6 | Prototype keys on the board: Exit (dark, X icon, top) and Pos1 (white, below it) next to the Entf and red keys; the Pos1 top face looks larger. |
-| overview.png | 1600x679 | Point 3 | Overview of the measured caps with legend-to-top-face distances in mm. |
+| overview.png | 1600x679 | Point 3 | Overview of the measured caps with legend-to-top-face distances in mm. IMG_8273 (pink Shift) is rotated so that the arrow points up; the X cap (IMG_8275, right) is rotated to match the template orientation. |
 | overlay_IMG_8271a.png | 401x774 | Point 3 | Numpad "+": legend top gap 1.68 mm (file 2.61 mm). |
 | overlay_IMG_8275l.png | 462x447 | Point 3 | F12: legend top gap 1.55 mm (file 2.78 mm). |
 | overlay_IMG_8279a.png | 813x559 | Points 3, 4 | Pink "# '" cap: inner face edge vs print; # 2.62 mm from the left edge, ' 2.62 mm from the right edge; 外框 is about 1 mm wider than the flat face. |

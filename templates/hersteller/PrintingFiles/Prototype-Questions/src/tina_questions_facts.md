@@ -31,7 +31,7 @@ Top of 外框 minus top of 图层 1 (mm, negative = 外框 higher), grouped by S
 - Images: p2_template_f12.png, p2_template_numpad.png, p2_template_xcandidates_exit.png (Exit, with Entf), photos IMG_8275, IMG_8266, IMG_8283.
 
 ## Point 3 — General upward shift of the print on the caps
-Legend top gap to top face, file vs photo (mm): Numpad "+" 2.61 → 1.68; CapsLock 2.78 → ~1.3; F12 2.78 → 1.55; chevron 1u 2.78 → ~2.0; pink "#" 2.61 → 1.71; Exit X-icon 2.78 → 2.36; Numpad Enter 2.78 → 2.6. → 6 of 7 caps print 0.4–1.5 mm higher than the file, amount varies per cap. Part of it is explained by point 4 (~0.5 mm), the rest not by the file.
+Legend top gap to top face, file vs photo (mm): Numpad "+" 2.61 → 1.68; CapsLock 2.78 → ~1.3; F12 2.78 → 1.55; chevron 1u 2.78 → ~2.0; pink "#" 2.61 → 1.71; Exit X-icon 2.78 → 2.75 (tile rotated to template orientation; old 2.36 came from the cap lying sideways); pink Shift 1u 19 % → 14 % of face height (IMG_8273, arrow up; ~0.7 mm higher); Numpad Enter 2.78 → 2.6. → most caps print 0.7–1.5 mm higher than the file, Exit and Numpad Enter not, amount varies per cap. Part of it is explained by point 4 (~0.5 mm), the rest not by the file.
 - Question: Is the print position shifted upwards in printing (jig/fixture, registration)? Is the offset different per cap/jig?
 - Images: overview.png / overlay_IMG_8271a.png, overlay_IMG_8275l.png, overlay_IMG_8279a.png.
 
