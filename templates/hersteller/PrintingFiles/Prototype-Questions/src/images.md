@@ -11,10 +11,10 @@ Colour code in all template renders: orange = print area (打印), cyan = top-fa
 | p2_template_numpad.png | ~740x920 | Point 2 | Numpad "3" and Numpad Enter: on Enter 外框 sits 0.56 mm higher than on "3". |
 | p2_template_xcandidates_exit.png | ~742x590 | Point 2 | Entf (left) and Exit (right): 外框 sits at a different height relative to 图层 1. |
 | p5_template_sizes.png | 1513x694 | Point 5 (new) | F10, F11, F12 have a 19.13 mm print area, Druck has 20.00 mm. |
-| p6_template_ende_exit.png | 852x688 | Point 6 (new) | Ende (row 3) and Exit (row 6) at the same scale: identical print area (20.00 mm) and 外框 (14.67 x 14.62 mm), but 外框 sits 0.61 mm vs 1.23 mm above the base frame. |
+| p6_template_pos1_exit.png | 850x688 | Point 6 | Pos1 (row 5) and Exit (row 6) at the same scale: identical print area (20.00 mm) and 外框 (14.67 x 14.62 mm), but 外框 sits 0.84 mm vs 1.23 mm above the base frame. |
 | IMG_8275.JPEG | 880x530 | Point 2 | Prototype F12 (left) and Exit X-icon (right), photo crop. |
 | IMG_8266.JPEG | 420x820 | Point 2 | Prototype Numpad Enter, rotated 90 deg counter-clockwise from the original so that the icon reads as in the template. |
-| IMG_8283.JPEG | 1536x1500 | Points 2, 6 | Prototype keys on the board: Exit (dark, X icon, top) and Ende (white, below it) next to the Entf and red keys; the Ende top face looks larger. |
+| IMG_8283.JPEG | 1536x1500 | Points 2, 6 | Prototype keys on the board: Exit (dark, X icon, top) and Pos1 (white, below it) next to the Entf and red keys; the Pos1 top face looks larger. |
 | overview.png | 1600x679 | Point 3 | Overview of the measured caps with legend-to-top-face distances in mm. |
 | overlay_IMG_8271a.png | 401x774 | Point 3 | Numpad "+": legend top gap 1.68 mm (file 2.61 mm). |
 | overlay_IMG_8275l.png | 462x447 | Point 3 | F12: legend top gap 1.55 mm (file 2.78 mm). |
@@ -29,6 +29,6 @@ Colour code in all template renders: orange = print area (打印), cyan = top-fa
 Notes
 - All files are at most 1600 px on the long side. Photo originals were cropped to the relevant caps with margin; none are retouched.
 - Text file names use `.JPEG` for the photos; the files are saved with exactly these names.
-- p3_template_less.png is not in any `IMAGES:` line of tina_questions_text.md (Point 1 lists p1_template_capslock.png and overlay_IMG_8272a.png). p5_template_sizes.png (Point 5) and p6_template_ende_exit.png (Point 6) are not listed either (Point 5 lists p2_template_f12.png, Point 6 lists IMG_8283.JPEG).
+- p3_template_less.png is not in any `IMAGES:` line of tina_questions_text.md (Point 1 lists p1_template_capslock.png and overlay_IMG_8272a.png). p5_template_sizes.png (Point 5) and p6_template_pos1_exit.png (Point 6) are not listed either (Point 5 lists p2_template_f12.png, Point 6 lists IMG_8283.JPEG).
 - overlay_IMG_8271a/8272a/8275l/8279a have their original small sizes (400-815 px), no upscaling.
 - Source of the render script: scratchpad/tina_pdf/render.py (template renders), photos.py, fixp2.py.

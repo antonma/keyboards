@@ -44,10 +44,10 @@ Pink "# '" cap key_hash_r4: 外框 24.57 × 14.62 mm, visible flat face on photo
 Print areas (打印 per key) are either 20.00 mm or 19.13 mm high/wide, mixed across the board (e.g. F3–F12 and F11 19.13 mm, F1/F2/Druck/Rollen/Pause 20.00 mm; Shift-L 44.43 × 19.13). On F11/F12 the base frame 图层 1 extends below the print area (render p2_template_f12.png).
 - Question: Which print area size is correct? Does the smaller size leave an unprinted strip at the bottom edge of the cap?
 
-## Point 6 — Top face size differs per STA row (Ende r3 vs Exit r6)
-key_ende_r3 looks clearly larger on the prototype than key_exit_r6/key_entf_r6 (IMG_8283). In the template both have print area 20.00 × 20.00 mm and 外框 14.67 × 14.62 mm (identical). 外框 sits 0.61 mm above its base on r3, 1.23 mm on r6.
+## Point 6 — Top face size differs per STA row (Pos1 r5 vs Exit r6)
+key_pos1_r5 (below Exit) looks clearly larger on the prototype than key_exit_r6 (IMG_8283; first named Ende r3 by mistake). In the template both have print area 20.00 × 20.00 mm and 外框 14.67 × 14.62 mm (identical). 外框 sits 0.84 mm above its base on r5, 1.23 mm on r6.
 - Possible explanation: different molds per STA row (r6 taller, more inclined top) → flat face appears smaller; light caps look larger than dark ones.
-- Question: Do the r3 and r6 molds have different top face sizes? What is the top face size per row, so we can adjust the template?
+- Question: Do the r5 and r6 molds have different top face sizes? What is the top face size per row, so we can adjust the template?
 
 ## Point 7 — Chipping / small defects
 - IMG_8281 (X, white top / dark translucent skirt): dark notch at the front-left edge where the white top meets the dark skirt.

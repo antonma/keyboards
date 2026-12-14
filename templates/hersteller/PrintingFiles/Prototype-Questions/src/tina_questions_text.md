@@ -216,32 +216,32 @@ IMAGES: p5_template_sizes.png
 
 ---
 
-## Point 6 – Top face size differs per STA row (Ende r3 vs Exit r6)
-## 第 6 点 – 不同 STA 行的顶面大小不同（Ende r3 与 Exit r6）
+## Point 6 – Top face size differs per STA row (Pos1 r5 vs Exit r6)
+## 第 6 点 – 不同 STA 行的顶面大小不同（Pos1 r5 与 Exit r6）
 
 **What I see**
-On the prototype, key_ende_r3 looks clearly larger than key_exit_r6 and key_entf_r6 (IMG_8283).
+On the prototype, key_pos1_r5 (below Exit) looks clearly larger than key_exit_r6 (IMG_8283).
 In the template both have the same print area: 20.00 × 20.00 mm.
 外框 is also the same: 14.67 × 14.62 mm.
-外框 sits 0.61 mm above its base on r3 and 1.23 mm on r6.
+外框 sits 0.84 mm above its base on r5 and 1.23 mm on r6.
 Light caps also look larger than dark caps.
 
 **Possible reason**
 The molds of the STA rows may be different. Row r6 may be taller with a more inclined top. Then the flat face looks smaller.
 
 **Questions**
-1. Do the r3 and r6 molds have different top face sizes?
+1. Do the r5 and r6 molds have different top face sizes?
 2. What is the top face size for each row, so that I can adjust the template?
 Please clarify with the designer.
 
 **问题 / Questions (中文)**
-1. r3 和 r6 的模具顶面大小是否不同？
+1. r5 和 r6 的模具顶面大小是否不同？
 2. 每一排的顶面大小是多少？这样我可以调整模板。
 请和设计师确认。
 
-Images: IMG_8283 (Ende next to Exit and Entf)
+Images: IMG_8283 (Pos1 below Exit)
 
-IMAGES: p6_template_ende_exit.png, IMG_8283.JPEG
+IMAGES: p6_template_pos1_exit.png, IMG_8283.JPEG
 
 ---
 
