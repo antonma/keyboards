@@ -16,8 +16,8 @@ Der Abschnitt „Agentic System“ der CLAUDE.md richtet sich an den Hauptagente
 
 1. Windows: immer `py -3`; in Scripts mit Unicode-Ausgabe stdout auf utf-8 umstellen.
 2. Temporäres nach `d:\tmp` oder ins Scratchpad — keine Task-/Notiz-Dateien ins Repo.
-3. **Nach jeder PDF-Manipulation `scripts/verify_template.py` fahren** (bzw. den Skill
-   `cherry-template-validator` für Cherry-135). Schlägt es fehl: erst fixen, maximal 2 Retries,
+3. **Nach jeder PDF-Manipulation `scripts/verify_template.py` fahren** (bzw.
+   `scripts/verify_cherry.py` für Cherry-135). Schlägt es fehl: erst fixen, maximal 2 Retries,
    dann mit Befund zurück an den Hauptagenten. Kein Push mit rotem Gate.
 4. `templates/GK75-German-Tigry-original.pdf` und alles unter `templates/hersteller/` sind
    Originale — nie überschreiben, immer neue Datei/Version.
