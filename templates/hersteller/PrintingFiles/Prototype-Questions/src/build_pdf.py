@@ -10,7 +10,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (BaseDocTemplate,PageTemplate,Frame,Paragraph,Spacer,Image as RLImage,KeepTogether,CondPageBreak,Table,TableStyle,HRFlowable)
 from reportlab.graphics.shapes import Drawing,Rect,Line
 D=os.path.dirname(os.path.abspath(__file__)); S=D  # src/ holds the text, images.md and img/
-OUT=os.path.join(os.path.dirname(D),'DELTASET_Alpine_Prototype_Questions_EN-CN_draft.pdf')
+OUT=os.path.join(os.path.dirname(D),'DELTASET_Alpine_Prototype_Questions_EN-CN.pdf')
 pdfmetrics.registerFont(TTFont('YH','C:/Windows/Fonts/msyh.ttc',subfontIndex=0))
 pdfmetrics.registerFont(TTFont('YHB','C:/Windows/Fonts/msyhbd.ttc',subfontIndex=0))
 pdfmetrics.registerFontFamily('YH',normal='YH',bold='YHB',italic='YH',boldItalic='YHB')
@@ -95,7 +95,7 @@ for l in lines:
 flush()
 def footer(c,doc):
     c.saveState(); c.setFont('YH',8); c.setFillColor(GREY)
-    c.drawString(20*mm,10*mm,'DELTASET Alpine STA – Prototype questions (draft) / 样品问题（草稿）')
+    c.drawString(20*mm,10*mm,'DELTASET Alpine STA – Prototype questions / 样品问题')
     c.drawRightString(190*mm,10*mm,'Page %d'%doc.page); c.restoreState()
 doc=BaseDocTemplate(OUT,pagesize=A4,leftMargin=20*mm,rightMargin=20*mm,topMargin=18*mm,bottomMargin=18*mm,title='DELTASET Alpine STA - Prototype questions',author='Anton')
 doc.addPageTemplates([PageTemplate(id='p',frames=[Frame(20*mm,18*mm,170*mm,A4[1]-36*mm,id='f',leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0)],onPage=footer)])
