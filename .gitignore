@@ -57,3 +57,6 @@ templates/hersteller/Mystic Rose/mystic-rose_3.af
 templates/hersteller/NeonDrive.zip
 templates/hersteller/NeonDrive/Neon Drive_v1.af
 templates/hersteller/Sakura/Sakura-template_v7.psd
+
+# Affinity-Proxy: .mcp.json wird nur im Codespace aus mcp/affinity-proxy/mcp.codespace.json erzeugt
+/.mcp.json

@@ -1,0 +1,7 @@
+# Keycap-Pipeline (scripts/) + Affinity-Proxy-MCP (mcp/affinity-proxy)
+pymupdf
+pikepdf
+pillow
+numpy
+pyyaml
+mcp>=1.30,<2
