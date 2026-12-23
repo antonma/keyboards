@@ -13,6 +13,9 @@ Getestet mit Blender 5.1.1, Cycles/OptiX. `prep.py` braucht PyMuPDF, Pillow, num
 Für Schritt 2 und 3 absolute Pfade verwenden. `render-Ordner` ist `templates/hersteller/<Set>/render`.
 Eingabe sind dort `<set>_keys.json` (Tastenpositionen) und das Release-PDF; dessen Pfad steht in `prep.py` unter `CFG` und muss bei einem neuen Release angepasst werden.
 
+## Video
+`video.py` rendert vier Einstellungen als Einzelbilder und schneidet sie mit Überblendungen (325 Frames, 24 fps, 1920 x 1080). Aufruf steht im Kopf der Datei. Bisher nur für Alpine ausgelegt (Tastennamen). Dauer rund 30 Minuten auf der RTX 4070 SUPER, abgebrochene Läufe sind fortsetzbar.
+
 ## Kappenmaße
 Stehen in `build.py` (`P`, `ROWS`).
 - **Alpine (STA)**: v4, Freigabe Anton 2026-12-23 (v3 mit durchhängender Seitenkante und Fühlstrichen auf F/J), aus Handyfotos des Prototyps gemessen (IMG_8343 Seite, IMG_8344 oben, IMG_8345 Fühlstrich J), Genauigkeit einige Zehntelmillimeter. Keine Werkzeugmaße.
