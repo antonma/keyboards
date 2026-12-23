@@ -13,8 +13,8 @@ C={n:coll(n) for n in('Caps','Smoke','Switches','LEDs','Case','Studio')}
 # ---------- Geometrie ----------
 if STA:   # Einzug hinten/vorne/seitlich aus dem Hersteller-Rahmen; Deckelhoehe, Wandwoelbung, Eckradien aus Prototyp-Fotos IMG_8280..8282
     # v3 (2026-12-23): gemessen an IMG_8344 (oben, Pitch 19.05 = 540 px) und IMG_8343 (Seite, Pitch 605 px).
-    # Fingerflaeche ~13.8 x 14.1 mm, Kante knapp (0.35), Mulde ~0.3, Deckel 2.7, Seiten minimal bauchig (bow).
-    P=dict(base=18.0,b=1.7,f=2.2,s=2.1,rb=2.0,rt=2.9,dish=.33,lid=2.7,fil=.35,pow=1.75,bow=.2)
+    # Fingerflaeche ~13.8 x 14.1 mm, Kante knapp (0.35), Mulde: Seitenkante haengt vorne-hinten 0.38 durch (sag), Mitte zusaetzlich 0.22 (dish), Deckel 2.7, Seiten minimal bauchig (bow).
+    P=dict(base=18.0,b=1.7,f=2.2,s=2.1,rb=2.0,rt=2.9,dish=.22,sag=.38,lid=2.7,fil=.35,pow=1.75,bow=.2)
     ROWS={"r1":(10.5,-5.9),"r2":(10.6,-.4),"r3":(10.7,0.0),"r4":(10.0,-1.5),"r5":(12.1,.6),"r6":(11.9,0.0)}
 else:     # MOA: Freigabe-Masse 2026-10-05
     P=dict(H=9.8,base=18.0,top=12.5,wz=6.6,ww=16.6,rb=2.4,rt=5.2,dish=.6)
@@ -82,9 +82,11 @@ def build_sta(k,iso):
     if k['uy']==2 and not iso: tilt=(ROWS[k['row']][1]+ROWS['r%d'%(int(k['row'][1])-1)][1])/2
     if iso: H,tilt=10.5,-.5
     T=math.tan(math.radians(tilt)); ring,w,h=foot(k,iso); dish=0 if iso else P['dish']
-    zt=lambda y:H+y*T
     # Plateau-Grenzen fuer die glatte Mulde
     px=w/2-P['s']; cy=(P['f']-P['b'])/2; py=(h-P['f']-P['b'])/2; ex=max(0,px-6.9); ey=max(0,py-7.05)
+    sag=0 if iso else (.2 if k['row']=='r1' else P['sag'])
+    # Zylindrische Mulde: Oberkante UND Deckelfuge folgen dem Durchhang, sonst wirkt die Kappe von der Seite flach
+    zt=lambda y:H+y*T-sag*(1-min(1,max(0,abs(y-cy)-ey)/(py-ey))**2)
     def sink(x,y):
         a=min(1,(max(0,abs(x)-ex)/(px-ex)))**2; b=min(1,(max(0,abs(y-cy)-ey)/(py-ey)))**2
         return dish*(1-a)*(1-b)
@@ -191,6 +193,12 @@ for k in L['keys']:
     for me in (a,b):
         if me:
             t=bmesh.new(); t.from_mesh(me); stat.append(sum(1 for e in t.edges if not e.is_manifold)); t.free()
+    if STA and k['n'] in('key_f_r3','key_j_r3'):   # Fuehlstrich, Lage nach IMG_8345 (J)
+        bar=bpy.data.meshes.new('Homing'); bm=bmesh.new(); bmesh.ops.create_uvsphere(bm,u_segments=24,v_segments=12,radius=.28)
+        for v in bm.verts: v.co.x+=1.15*(1 if v.co.x>0 else -1 if v.co.x<0 else 0); v.co.z*=1.1
+        for f in bm.faces: f.smooth=True
+        bm.loops.layers.uv.new('Legend')   # UV (0,0) = transparent, also reine Kappenfarbe
+        bm.to_mesh(bar); bm.free(); h=add('homing_'+k['n'],bar,'Caps',(loc[0],loc[1]-4.2,ROWS['r3'][0]-.27+loc[2]),M['cap']); h['base']=list(lin(col))[:3]
     if b: s=add('smoke_'+k['n'],b,'Smoke',loc,M['smoke']); s.rotation_euler.z=rz
     sx=(.125*U) if iso else 0
     pos=(k['x']-cx+sx,k['y']-cy)

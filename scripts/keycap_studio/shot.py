@@ -43,7 +43,10 @@ elif SHOT=='cap':
 if SHOT=='cmp':
     t=(key('key_w_r4')+key('key_s_r3'))/2; look(t+Vector((2,8,230)),t,125); cam.rotation_euler=root.rotation_euler; cam.location=t+root.matrix_world.to_3x3()@Vector((2,6,230)); rx,ry=1500,1160
 elif SHOT=='side':
-    R=root.matrix_world; xs=[o.location for o in D.collections['Caps'].objects]; mx=max(v.x for v in xs); cam.location=R@Vector((mx+400,0,7)); cd.lens=105
+    R=root.matrix_world; xs=[o.location for o in D.collections['Caps'].objects]; mx=max(v.x for v in xs)-25
+    for c_ in ('Caps','Smoke','Switches','LEDs'):   # letzte Spalte (2u-Tasten) ausblenden, 1u-Profil aller Reihen sichtbar
+        for o in D.collections[c_].objects: o.hide_render=o.location.x>mx+15
+    cam.location=R@Vector((mx+400,0,7)); cd.lens=105
     cam.rotation_euler=(R.to_3x3()@__import__('mathutils').Matrix(((0,0,1),(1,0,0),(0,1,0)))).to_euler(); rx,ry=2400,400
 sc.render.resolution_x,sc.render.resolution_y=rx,ry; sc.render.resolution_percentage=int(100*SC); sc.render.filepath=OUT
 p=bpy.context.preferences.addons['cycles'].preferences; p.compute_device_type='OPTIX'; p.get_devices()
