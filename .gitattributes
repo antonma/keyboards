@@ -6,3 +6,5 @@ templates/hersteller/PrintingFiles/Prototype-Questions/**/*.pdf filter=lfs diff=
 templates/hersteller/PrintingFiles/Prototype-Questions/**/*.png filter=lfs diff=lfs merge=lfs -text
 templates/hersteller/PrintingFiles/Prototype-Questions/**/*.jpg filter=lfs diff=lfs merge=lfs -text
 templates/hersteller/PrintingFiles/Prototype-Questions/**/*.JPEG filter=lfs diff=lfs merge=lfs -text
+templates/hersteller/*/render/*.png filter=lfs diff=lfs merge=lfs -text
+templates/hersteller/*/render/*.blend filter=lfs diff=lfs merge=lfs -text

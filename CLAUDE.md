@@ -96,6 +96,7 @@ scripts/
   apply_legend_colors.py           # Legende-Farben per Gruppe (PyMuPDF overdraw)
   make_v7.py                       # v6→v7: Uppercase Modifier Labels (PyMuPDF)
   layout-mapper.py                 # VIA JSON → Layout-Daten
+  keycap_studio/                   # Blender-Produktbilder: Release-PDF -> Szene -> Render, s. README
   brain_write.py                   # Brain-DB-Note in EINEM Aufruf (Dedup, Supersede, Secret-Check, --dry-run)
 templates/
   GK75-German-Tigry-original.pdf   # Hersteller-Original (NICHT ÄNDERN)
