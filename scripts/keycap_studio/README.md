@@ -14,7 +14,7 @@ Für Schritt 2 und 3 absolute Pfade verwenden. `render-Ordner` ist `templates/he
 Eingabe sind dort `<set>_keys.json` (Tastenpositionen) und das Release-PDF; dessen Pfad steht in `prep.py` unter `CFG` und muss bei einem neuen Release angepasst werden.
 
 ## Video
-`video.py` rendert vier Einstellungen als Einzelbilder und schneidet sie mit Überblendungen (325 Frames, 24 fps), wahlweise `16x9` (1920 x 1080) oder `9x16` (1080 x 1920, eigene Kamerawege). Aufruf steht im Kopf der Datei. Bisher nur für Alpine ausgelegt (Tastennamen). Dauer rund 30 Minuten auf der RTX 4070 SUPER, abgebrochene Läufe sind fortsetzbar.
+`video.py` rendert vier Einstellungen als Einzelbilder und schneidet sie mit Überblendungen (325 Frames, 24 fps), wahlweise `16x9` (1920 x 1080) oder `9x16` (1080 x 1920, eigene Kamerawege). Aufruf steht im Kopf der Datei. Läuft für Alpine (Nacht-Szene, LEDs gehen auf) und Hello (Tag-Szene, ohne LEDs). Dauer rund 30 Minuten auf der RTX 4070 SUPER, abgebrochene Läufe sind fortsetzbar.
 
 ## Kappenmaße
 Stehen in `build.py` (`P`, `ROWS`).
