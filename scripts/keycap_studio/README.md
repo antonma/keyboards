@@ -15,7 +15,7 @@ Eingabe sind dort `<set>_keys.json` (Tastenpositionen) und das Release-PDF; dess
 
 ## Kappenmaße
 Stehen in `build.py` (`P`, `ROWS`).
-- **Alpine (STA)**: v4 vom 2026-12-23 (v3 mit durchhängender Seitenkante und Fühlstrichen auf F/J), aus Handyfotos des Prototyps gemessen (IMG_8343 Seite, IMG_8344 oben, IMG_8345 Fühlstrich J), Genauigkeit einige Zehntelmillimeter. Keine Werkzeugmaße.
+- **Alpine (STA)**: v4, Freigabe Anton 2026-12-23 (v3 mit durchhängender Seitenkante und Fühlstrichen auf F/J), aus Handyfotos des Prototyps gemessen (IMG_8343 Seite, IMG_8344 oben, IMG_8345 Fühlstrich J), Genauigkeit einige Zehntelmillimeter. Keine Werkzeugmaße.
 - **Hello (MOA)**: Freigabe Anton 2026-10-05, bestätigt 2026-12-23.
 
 Das Gehäuse ist neutral und kein echtes Produkt.
